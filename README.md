@@ -1,7 +1,8 @@
 **TaskSphere**
 
 A modern role-based productivity and task management platform designed for school students, college students, and working professionals.
-**Link:**https://idyllic-cannoli-d2ff12.netlify.app/
+**Link:** https://idyllic-cannoli-d2ff12.netlify.app/
+
 **Features**
 
 Role-based authentication
@@ -20,23 +21,23 @@ Logout and session handling
 
 **Roles**
 
-**School Student**
-  Homework tracking
-  Study planner
-  Notes
-  Exam management
-  
-**College Student****
-  Coding hub
-  Hackathon tracker
-  Projects
-  Assignments
-  
-**Working Professional**
-  Work task management
-  Team projects
-  Meetings
-  Productivity tracking
+  **School Student**
+    Homework tracking
+    Study planner
+    Notes
+    Exam management
+    
+  **College Student****
+    Coding hub
+    Hackathon tracker
+    Projects
+    Assignments
+    
+  **Working Professional**
+    Work task management
+    Team projects
+    Meetings
+    Productivity tracking
   
 **Technologies Used**
   HTML
