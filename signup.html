@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>TaskSphere Signup</title>
+
+  <link rel="stylesheet" href="css/signup.css">
+</head>
+<body>
+
+  <div class="container">
+
+    <div class="signup-box">
+
+      <h1>Create Account</h1>
+
+      <p>Join TaskSphere</p>
+
+      <form id="signupForm">
+
+        <input
+          type="text"
+          id="name"
+          placeholder="Full Name"
+          required
+        >
+
+        <input
+          type="email"
+          id="email"
+          placeholder="Enter Email"
+          required
+        >
+
+        <input
+          type="password"
+          id="password"
+          placeholder="Enter Password"
+          required
+        >
+
+        <input
+          type="password"
+          id="confirmPassword"
+          placeholder="Confirm Password"
+          required
+        >
+
+        <select id="role">
+
+          <option>School Student</option>
+
+          <option>College Student</option>
+
+          <option>Working Professional</option>
+
+        </select>
+
+        <button type="submit">
+          Create Account
+        </button>
+
+      </form>
+
+      <div class="login-link">
+        Already have account?
+        <a href="login.html">Login</a>
+      </div>
+
+    </div>
+
+  </div>
+
+  <script src="js/signup.js"></script>
+
+</body>
+</html>
